@@ -1,0 +1,8 @@
+{
+  "name": "atp-w09-tanggal",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node index.js"
+  }
+}
