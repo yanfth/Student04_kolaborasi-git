@@ -9,3 +9,4 @@ const result = new Intl.DateTimeFormat("en-GB", {
 }).format(date);
 
 console.log(result);
+
