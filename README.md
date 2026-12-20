@@ -1,3 +1,8 @@
-# Pemformat tanggal
+## Prasyarat
+- Node.js
+- npm
 
-Aplikasi CLI untuk latihan branch, pull request, dan code review IF13AT13.
+## Cara Instalasi
+Jalankan perintah berikut di dalam folder proyek:
+```bash
+npm ci --offline --no-audit --no-fund
